@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teachers' Day – Hindi Ma’am</title>
+<style>
+body {
+  margin:0; 
+  font-family:"Noto Serif Devanagari", "Poppins", serif;
+  background:linear-gradient(135deg,#fffdf5,#fff9eb,#fff6e0);
+  text-align:center; 
+  color:#4a2c2a; 
+  overflow-x:hidden;
+}
+
+.screen {
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+.hidden {display:none}
+
+h1 {
+  font-size:clamp(28px,6vw,50px);
+  background:linear-gradient(90deg,#8b0000,#d4af37);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  text-shadow:0 3px 10px #00000030;
+}
+
+h2 {
+  font-size:clamp(22px,4.5vw,32px);
+  color:#5a2d2d;
+}
+
+p {
+  line-height:1.8;
+  font-size:clamp(16px,2.6vw,19px);
+  color:#333;
+  max-width:800px;
+  font-weight:500;
+}
+
+.btn {
+  margin-top:20px;
+  padding:12px 28px;
+  background:linear-gradient(135deg,#8b0000,#c41e3a);
+  color:#fff;
+  border:0;
+  border-radius:14px;
+  font-weight:700;
+  cursor:pointer;
+  box-shadow:0 6px 14px #00000040;
+  transition:.25s;
+}
+.btn:hover {
+  transform:translateY(-3px) scale(1.05);
+}
+
+.card {
+  max-width:min(800px,92vw);
+  background:rgba(255,255,255,0.9);
+  border-radius:16px;
+  border:2px solid #d4af37;
+  padding:30px;
+  margin:14px auto;
+  box-shadow:0 10px 25px #00000025;
+  animation:float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-6px);}
+}
+
+.final-msg {
+  font-size:clamp(26px,5vw,40px);
+  font-weight:700;
+  background:linear-gradient(90deg,#d4af37,#8b0000,#d4af37);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  animation:shine 6s linear infinite;
+}
+@keyframes shine {to{background-position:200%}}
+
+/* Floating icons */
+.icon {
+  position:fixed;
+  font-size:22px;
+  opacity:.25;
+  pointer-events:none;
+  animation:floatUp linear forwards;
+}
+@keyframes floatUp {
+  to{transform:translateY(-110vh) translateX(var(--dx));opacity:0}
+}
+
+#confetti {
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+}
+
+/* ===== Gallery Section ===== */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 10px;
+}
+
+.photo-frame {
+  width: 260px;         /* fixed width of frame */
+  height: 320px;        /* fixed height of frame */
+  background: #fff;
+  border: 6px solid transparent;
+  background-image: linear-gradient(#fff, #fff),
+    linear-gradient(135deg, #d4af37, #8b0000, #d4af37);
+  background-origin: border-box;
+  background-clip: content-box, border-box;
+  border-radius: 16px;
+  padding: 12px;
+  text-align: center;
+  box-shadow: 0 8px 20px #00000030;
+  transition: transform 0.3s ease;
+  margin: auto; /* to center frames in grid */
+}
+
+.photo-frame:hover {
+  transform: scale(1.05);
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 220px;     /* image ka fixed height inside frame */
+  object-fit: cover; /* crop properly */
+  border-radius: 12px;
+  box-shadow: 0 4px 10px #00000040;
+}
+
+.photo-frame p {
+  margin-top: 10px;
+  font-weight: 600;
+  color: #5a2d2d;
+  font-size: 16px;
+}
+
+
+</style>
+</head>
+<body>
+
+<!-- Page 1 -->
+<section id="page1" class="screen">
+  <p style="font-size:20px;font-weight:600;color:#8b0000;">
+  गुरु ब्रह्मा गुरु विष्णुः<br>
+  गुरुर्देवो महेश्वरः ।<br>
+  गुरु साक्षात् परब्रह्म<br>
+  तस्मै श्री गुरवे नमः ॥
+  </p>
+  <h1>🌸 Happy Teacher’s Day 🌸</h1>
+  <p style="font-size:18px;">To My Respected Hindi Ma’am</p>
+  <button class="btn" onclick="goAhead()">Click Here →</button>
+</section>
+
+<!-- Page 2 -->
+<section id="page2" class="screen hidden">
+  <div class="card">
+   <h2>💌 A Note of Respect</h2>
+<p>
+Respected Teachers,<br><br>
+On this Teacher’s Day, I wish to express my heartfelt gratitude to all my respected Mam and Sir.  
+You are not only wonderful teachers but also true guides in life.  
+The way you teach us is not just about books, but also about values, discipline, and wisdom.  
+<br><br>
+You all have changed my way of looking at life,  
+inspired me to be better every day,  
+and made learning a beautiful journey filled with knowledge and growth.  
+<br><br>
+Thank you for your guidance, patience, and blessings.  
+I feel truly fortunate to be a student of such inspiring teachers.  
+<br><br>
+With deep respect,<br>
+<b>– Suryakanta Senapati<br>Department of ECE</b>
+</p>
+    <section class="gallery">
+  <div class="photo-frame"><img src="img1.jpg"><p>Teacher $ Student</p></div>
+  <div class="photo-frame"><img src="img2.jpg"></div>
+  <div class="photo-frame"><img src="img3.jpg"></div>
+  <div class="photo-frame"><img src="img4.jpg"></div>
+</section>
+
+
+  </div>
+  <button class="btn" onclick="nextPage(3)">Final Page →</button>
+</section>
+
+<!-- Page 3 -->
+<section id="page3" class="screen hidden">
+  <h1 class="final-msg">🌟 Thank You All Ma’am & Sir 🌟</h1>
+  <p style="font-weight:600;">Your blessings and teachings will always guide me.</p>
+  <canvas id="confetti"></canvas>
+</section>
+
+<script>
+const pages=[1,2,3].map(n=>document.getElementById("page"+n));
+function showOnly(n){pages.forEach(p=>p.classList.add("hidden"));pages[n-1].classList.remove("hidden");}
+function goAhead(){showOnly(2);}
+function nextPage(n){showOnly(n);if(n===3){startConfetti();}}
+
+/* Floating icons (pens, books, diya) */
+function spawnIcon(){
+  const icons=["📖","🖋️","📚","🪔"];
+  const h=document.createElement("div");
+  h.className="icon";
+  h.textContent=icons[Math.floor(Math.random()*icons.length)];
+  h.style.left=Math.random()*100+"vw";
+  h.style.setProperty("--dx",(Math.random()*60-30)+"px");
+  h.style.animationDuration=(6+Math.random()*5)+"s";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),11000);
+}
+setInterval(spawnIcon,1500);
+
+/* Confetti */
+const cf=document.getElementById("confetti"),cctx=cf.getContext("2d");
+function sizeCF(){cf.width=innerWidth;cf.height=innerHeight;}sizeCF();addEventListener("resize",sizeCF);
+let confetti=[];let running=false;
+function startConfetti(){if(running)return;running=true;
+for(let i=0;i<150;i++)confetti.push({x:Math.random()*cf.width,y:Math.random()*cf.height-cf.height,w:8+Math.random()*6,h:10+Math.random()*12,c:`hsl(${Math.random()*360},100%,55%)`,vy:2+Math.random()*3,vx:Math.random()*1.2-0.6,rot:Math.random()*360,vr:Math.random()*4-2});
+(function anim(){if(!running)return;cctx.clearRect(0,0,cf.width,cf.height);
+for(const p of confetti){cctx.save();cctx.translate(p.x,p.y);cctx.rotate(p.rot*Math.PI/180);
+cctx.fillStyle=p.c;cctx.fillRect(-p.w/2,-p.h/2,p.w,p.h);cctx.restore();
+p.x+=p.vx;p.y+=p.vy;p.rot+=p.vr;if(p.y>cf.height)p.y=-20;if(p.x<-20)p.x=cf.width+20;if(p.x>cf.width+20)p.x=-20;}
+requestAnimationFrame(anim);})();}
+
+</script>
+</body>
+</html>
